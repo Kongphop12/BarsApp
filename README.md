@@ -1,2 +1,2 @@
 # BarsApp
-Bars Smart Teacher Assistant
+Bars Smart Teacher Assistant is tools Teacher Assistant It helps accurately remember class assignments and students, and also features an AI facial recognition attendance system via the teacher's mobile app. Simply set up the tripod in front of the classroom and have the students Students walk into the camera's view, and the AI ​​system accurately records attendance, helping to determine how many students are attending and which subjects they are studying Furthermore, the system analyzes the enrollment of eligible and ineligible candidates using the DashBoard function.
